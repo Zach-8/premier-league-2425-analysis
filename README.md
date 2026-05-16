@@ -58,18 +58,6 @@ Haaland's numbers are interesting from the other direction — his xG of 20.3 is
 
 ---
 
-## What's Next
-
-This is part of an ongoing football analytics project. Upcoming additions:
-
-- Top 10 assisters breakdown
-- Goals per 90 minutes by position
-- Team goal contribution analysis  
-- xG vs Goals scatter plot (the most viral football chart format)
-- A predictive model for the **2026 FIFA World Cup** — which strikers will outperform their xG?
-
----
-
 ## About Me
 
 Data doesn't just inform — it tells stories. I'm Zubair Khan, a football obsessive and data analyst using visualisation tools to show the stories the scoreline doesn't. Follow along as this project grows through world of football
