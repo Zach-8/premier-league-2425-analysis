@@ -58,10 +58,20 @@ Haaland's numbers are interesting from the other direction — his xG of 20.3 is
 
 ---
 
-## About Me
+## About
 
-Data doesn't just inform — it tells stories. I'm Zubair Khan, a football obsessive and data analyst using visualisation tools to show the stories the scoreline doesn't. Follow along as this project grows through world of football
+I grew up loving stories — then spent years in MPC, engineering, and networking chasing a living instead. A random seminar on AI and ML reignited everything. Turns out data is just storytelling with better evidence.
+
+I'm Zubair Khan — a football obsessive turned data analyst, using visualisation tools to tell the stories the scoreline doesn't show. Follow along as this project grows through the world of football
+
+🔗 [linkedin.com/in/zubair-khan-22080753](https://www.linkedin.com/in/zubair-khan-22080753)
 
 ---
+
+## Read the Full Analysis
+
+The full newsletter breakdown — with the complete prediction and historical precedents — is on my Beehiiv newsletter.
+
+*🔗 [https://defensivemid-newsletter.beehiiv.com]*
 
 *Data source: FBref.com via Kaggle. All stats reflect the completed 2024/25 Premier League season.*
